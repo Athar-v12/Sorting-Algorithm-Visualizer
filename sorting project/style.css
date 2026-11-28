@@ -1,0 +1,135 @@
+/* Base styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  font-size: 2.5rem;
+  color: #333333;
+  margin-bottom: 25px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input,
+select,
+button {
+  padding: 12px 18px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Input & dropdown */
+input[type="text"],
+select {
+  width: 250px;
+  background: #f9f9f9;
+}
+
+select {
+  cursor: pointer;
+}
+
+/* Buttons */
+button {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+/* Complexity text */
+.complexity {
+  margin: 15px 0;
+  font-weight: bold;
+  font-size: 18px;
+  color: #222;
+}
+
+/* Stats section */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+
+.stats h3 {
+  margin: 0;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Charts layout */
+.charts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  justify-items: center;
+}
+
+.chart-container {
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Canvas for bar graph & charts */
+canvas {
+  background: #fefefe;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+#animatedTitle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+.letter {
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeInDrop 0.6s ease forwards;
+}
+
+@keyframes fadeInDrop {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

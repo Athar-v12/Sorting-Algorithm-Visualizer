@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>SORTING ALGORITHM PERFORMANCE FORECASTING</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="animatedTitle">SORTING ALGORITHM PERFORMANCE FORECASTING</h1>
+      <div class="controls">
+        <input
+          type="text"
+          id="arrayInput"
+          placeholder="Enter numbers (comma separated)"
+          value="5,3,8,4,2"
+        />
+        <button onclick="generateRandomArray()">Randomize Array</button>
+        <button onclick="generateArray()">Generate Array</button>
+        <select id="algorithmSelect">
+          <option value="bubbleSort">Bubble Sort</option>
+          <option value="selectionSort">Selection Sort</option>
+          <option value="insertionSort">Insertion Sort</option>
+          <option value="mergeSort">Merge Sort</option>
+          <option value="quickSort">Quick Sort</option>
+          <option value="heapSort">Heap Sort</option>
+        </select>
+        <button onclick="startSorting()">Start Sorting</button>
+      </div>
+
+      <div class="complexity" id="complexityInfo">
+        <p><strong>Best Case:</strong> <span id="bestCase">-</span></p>
+        <p><strong>Average Case:</strong> <span id="avgCase">-</span></p>
+        <p><strong>Worst Case:</strong> <span id="worstCase">-</span></p>
+      </div>
+      
+      <div class="stats">
+        <h3 id="executionTime">Execution Time: 0ms</h3>
+        <h3 id="operationCount">Operations: 0</h3>
+      </div>
+
+      <div class="charts">
+        <div class="chart-container">
+          <!-- Bar visualization of array being sorted -->
+          <canvas id="arrayCanvas" width="600" height="200"></canvas>
+        </div>
+        <div class="chart-container">
+          <!-- Line chart for actual vs theoretical operations -->
+          <canvas id="complexityChart" width="600" height="200"></canvas>
+        </div>
+        <div class="chart-container">
+          <!-- New animated graph showing the theoretical complexity curve -->
+          <canvas id="complexityAnimationChart" width="600" height="200"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
